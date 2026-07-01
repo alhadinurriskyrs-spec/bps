@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BPS Kota Pariaman · Data Pegawai</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header data-aos="fade-down" data-aos-duration="800">
+            <div class="header-content">
+                <div class="logo-container">
+                    <img src="foto-bps.jpg" alt="Logo BPS" class="logo-bps" />
+                    <div>
+                        <h1>BPS Kota Pariaman</h1>
+                        <p class="subtitle">Badan Pusat Statistik</p>
+                    </div>
+                </div>
+                <div class="kepala-container">
+                    <img src="foto-kepala-bps.jpg" alt="Kepala BPS" class="foto-kepala" />
+                    <div>
+                        <p class="label-kepala">Kepala BPS</p>
+                        <p class="nama-kepala">Riqadli, S.Si, M.M.</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Form Tambah Data -->
+        <section class="card form-section" data-aos="fade-right" data-aos-duration="800" data-aos-delay="100">
+            <h2>Tambah Data Pegawai</h2>
+            <form id="formPegawai">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" placeholder="Contoh: Ahmad Fauzi, S.Si" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="jabatan">Jabatan</label>
+                        <input type="text" id="jabatan" placeholder="Contoh: Statistik Ahli Madya" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="nip">NIP</label>
+                        <input type="text" id="nip" placeholder="18 digit NIP" />
+                    </div>
+                    <div class="form-group">
+                        <label for="pendidikan">Pendidikan</label>
+                        <input type="text" id="pendidikan" placeholder="Contoh: S-2 Manajemen" />
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">
+                    <span>+</span> Tambah Pegawai
+                </button>
+            </form>
+        </section>
+
+        <!-- Pencarian & Daftar Pegawai -->
+        <section class="card list-section" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+            <div class="search-header">
+                <h2>Daftar Pegawai</h2>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Cari nama atau jabatan..." />
+                    <span class="search-icon">🔍</span>
+                </div>
+            </div>
+
+            <!-- Tabel Pegawai -->
+            <div id="pegawaiContainer">
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>NIP</th>
+                                <th>Nama</th>
+                                <th>Jabatan</th>
+                                <th>Pendidikan</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="pegawaiTableBody">
+                            <!-- Data akan di-render oleh script.js -->
+                        </tbody>
+                    </table>
+                </div>
+                <p id="infoJumlah" class="info-jumlah"></p>
+            </div>
+        </section>
+
+        <!-- Detail Pegawai (Modal / Panel) -->
+        <div id="detailPanel" class="detail-panel hidden">
+            <div class="detail-content" data-aos="zoom-in" data-aos-duration="400">
+                <button id="closeDetail" class="close-btn">&times;</button>
+                <h3>Informasi Detail Pegawai</h3>
+                <div id="detailInfo">
+                    <!-- Detail akan diisi oleh script.js -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
